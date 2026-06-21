@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CD5FAE91-3F54-4E58-95C5-C77ACEA75DDF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PayersPointPOS</RootNamespace>
+    <AssemblyName>PayersPointPOS</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.4, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>packages\Guna.UI2.WinForms.2.0.4.4\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BusinessLogic\Utilities.cs" />
+    <Compile Include="DataAccessLayer\DBAccess.cs" />
+    <Compile Include="frmCashRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCashRegister.Designer.cs">
+      <DependentUpon>frmCashRegister.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDepartment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDepartment.Designer.cs">
+      <DependentUpon>frmDepartment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDiscount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDiscount.Designer.cs">
+      <DependentUpon>frmDiscount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMerchants.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMerchants.Designer.cs">
+      <DependentUpon>frmMerchants.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrivileges.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrivileges.Designer.cs">
+      <DependentUpon>frmPrivileges.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProducts.Designer.cs">
+      <DependentUpon>frmProducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSupplies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSupplies.Designer.cs">
+      <DependentUpon>frmSupplies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManufacturers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManufacturers.Designer.cs">
+      <DependentUpon>frmManufacturers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTax.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTax.Designer.cs">
+      <DependentUpon>frmTax.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUsers.Designer.cs">
+      <DependentUpon>frmUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmCashRegister.resx">
+      <DependentUpon>frmCashRegister.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDepartment.resx">
+      <DependentUpon>frmDepartment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDiscount.resx">
+      <DependentUpon>frmDiscount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMerchants.resx">
+      <DependentUpon>frmMerchants.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrivileges.resx">
+      <DependentUpon>frmPrivileges.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProducts.resx">
+      <DependentUpon>frmProducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSupplies.resx">
+      <DependentUpon>frmSupplies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManufacturers.resx">
+      <DependentUpon>frmManufacturers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTax.resx">
+      <DependentUpon>frmTax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUsers.resx">
+      <DependentUpon>frmUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="CustomControls\" />
+    <Folder Include="Entities\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\icons8_spotted_patterns_500px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\Login_100px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\blank-person.jpg" />
+    <None Include="Icons\taxes.png" />
+    <None Include="Icons\transactional.png" />
+    <None Include="Icons\storage.png" />
+    <None Include="Icons\delivery-van.png" />
+    <None Include="Icons\pos %281%29.png" />
+    <None Include="Icons\delivery-truck.png" />
+    <None Include="Icons\debit-card-modified.png" />
+    <None Include="Icons\PayersPoint2-modified.png" />
+    <None Include="Icons\Clear-modified.jpg" />
+    <None Include="Icons\PayersPoint.jpg" />
+    <None Include="Icons\debit-card.png" />
+    <None Include="Icons\customer.png" />
+    <None Include="Icons\paper.png" />
+    <None Include="Icons\drawer.png" />
+    <None Include="Icons\remove.png" />
+    <None Include="Icons\Clear.jpg" />
+    <None Include="Icons\broom2.png" />
+    <None Include="Icons\cash-counter.png" />
+    <None Include="Icons\departments.png" />
+    <None Include="Icons\discount %281%29.png" />
+    <None Include="Icons\department2.png" />
+    <Content Include="Icons\login.png" />
+    <None Include="Icons\login2.png" />
+    <None Include="Icons\new-item.png" />
+    <None Include="Icons\marijuana.png" />
+    <None Include="Icons\Manufacturer.png" />
+    <None Include="Icons\products.png" />
+    <None Include="Icons\merchants.png" />
+    <None Include="Icons\privilege.png" />
+    <Content Include="Icons\settings.png" />
+    <Content Include="Icons\sign-out.png" />
+    <Content Include="Icons\systems.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
